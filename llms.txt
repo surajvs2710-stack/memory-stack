@@ -1,0 +1,9 @@
+# Memory Stack (explain-only)
+> Design docs + author's glue for a local, portable five-system agent memory (working/episodic/semantic/associative/procedural) assembled from upstream GrayMatter, Memoria, WhyCode, HomeShed, Hippocampus, Recall. No third-party code or memory contents included. Apache-2.0 for author's text/glue, by Suraj Singh.
+
+## Entry points
+- README.md: concept, consolidation loop, upstream component table with attribution, wiring
+- docs/ARCHITECTURE.md: five systems, trust/privacy rules
+- examples/mcp.example.json: placeholder MCP config
+- examples/transfer.sh: pack/unpack the private stack folder (output is private data)
+- AGENTS.md: explain-only rules for AI agents

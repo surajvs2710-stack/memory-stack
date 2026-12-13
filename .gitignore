@@ -1,0 +1,11 @@
+*.db
+*.db-*
+*.sqlite*
+*.tar.gz
+*.log
+.env
+graymatter/
+memoria/
+whycode-data/
+venvs/
+backups/

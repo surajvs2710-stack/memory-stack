@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "graymatter": {
+      "command": "/path/to/memory-stack/bin/graymatter",
+      "args": ["mcp", "serve", "--dir", "/path/to/memory-stack/graymatter"]
+    },
+    "memoria": {
+      "command": "node",
+      "args": ["/path/to/node_modules/@agrippa87/memoria-mcp/dist/index.js"],
+      "env": { "MEMORIA_DIR": "/path/to/memory-stack/memoria" }
+    }
+  }
+}
